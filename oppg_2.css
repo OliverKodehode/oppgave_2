@@ -1,0 +1,141 @@
+.lexend-deca{
+  font-family: "Lexend Deca", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.big-shoulders{
+  font-family: "Big Shoulders", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root{
+    --car_types_borders: 2% 1%;
+    --learn_more_borders: 15% 50%;
+    --light_grey: hsl(0, 0%, 95%);
+}
+
+body{
+    background-color: var(--light_grey);
+    Font-size: 15px;
+}
+
+.header{
+  font-family: "Lexend Deca", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.car_types{
+    display: flex;
+    min-height: 500px;
+    max-width: 900px;
+}
+
+.car_type_desc{
+    color: hsla(0, 0%, 100%, 0.75);
+    font-family: "Lexend Deca", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.learn_more_sedans{
+    display: flex;
+    flex-direction: row;
+    background-color: var(--light_grey);
+    color: hsl(31, 77%, 52%);
+    margin-top: 40px;
+    height: 45px;
+    border-top-left-radius: var(--learn_more_borders);
+    border-top-right-radius: var(--learn_more_borders);
+    border-bottom-left-radius: var(--learn_more_borders);
+    border-bottom-right-radius: var(--learn_more_borders);
+    align-items: center;
+    justify-content: center;
+    max-width: 120px;
+    border-style: none;
+}
+
+.learn_more_suvs{
+    display: flex;
+    flex-direction: row;
+    background-color: var(--light_grey);
+    color: hsl(184, 100%, 22%);
+    margin-top: 40px;
+    height: 45px;
+    border-top-left-radius: var(--learn_more_borders);
+    border-top-right-radius: var(--learn_more_borders);
+    border-bottom-left-radius: var(--learn_more_borders);
+    border-bottom-right-radius: var(--learn_more_borders);
+    align-items: center;
+    justify-content: center;
+    max-width: 120px;
+    border-style: none;
+}
+
+.learn_more_luxury{
+    display: flex;
+    flex-direction: row;
+    background-color: var(--light_grey);
+    color: hsl(179, 100%, 13%);
+    margin-top: 40px;
+    height: 45px;
+    border-top-left-radius: var(--learn_more_borders);
+    border-top-right-radius: var(--learn_more_borders);
+    border-bottom-left-radius: var(--learn_more_borders);
+    border-bottom-right-radius: var(--learn_more_borders);
+    align-items: center;
+    justify-content: center;
+    max-width: 120px;
+    border-style: none;
+}
+
+.sedans{
+    background-color: hsl(31, 77%, 52%);    
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    justify-content: space-between;
+    border-top-left-radius: var(--car_types_borders);
+    border-bottom-left-radius: var(--car_types_borders);
+}
+
+.suvs{
+    background-color: hsl(184, 100%, 22%);
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    justify-content: space-between;    
+    padding: 40px;
+}
+
+.luxury{
+    background-color: hsl(179, 100%, 13%);
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    justify-content: space-between;
+    border-top-right-radius: var(--car_types_borders);
+    border-bottom-right-radius: var(--car_types_borders);
+}
+
+.icon{
+    height: 40px;
+    width: 64px;
+}
+
+.sedans h2{
+    color: var(--light_grey);
+}
+
+.suvs h2{
+    color: var(--light_grey);
+}
+
+.luxury h2{
+    color: var(--light_grey);
+}
